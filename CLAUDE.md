@@ -22,7 +22,7 @@ Landing page oficial de la banda **Dreams Of Neptune** (Morelia, Michoacán, Mé
 ├── assets/
 │   ├── css/styles.css    # Estilos
 │   ├── js/main.js        # Lee band.json y renderiza bio, estilos, miembros y redes
-│   └── img/              # favicon.svg, logos, fotos (members/ para fotos de miembros)
+│   └── img/              # logos, íconos y fotos (members/ para fotos de miembros)
 ├── README.md             # Guía para humanos
 └── LICENSE               # Código MIT; contenido de la banda: todos los derechos reservados
 ```
@@ -41,13 +41,21 @@ Landing page oficial de la banda **Dreams Of Neptune** (Morelia, Michoacán, Mé
 
 **Oscuro y crudo**: póster de concierto en blanco y negro.
 
-- Solo negro (`#000`) y blanco roto (`#f2f2f2`), sin colores de acento.
+- Solo negro (`#000`) y blanco hueso (`#ded7cc`, el mismo tono del logo), sin colores de acento.
 - Grano de fotocopia animado (`.grain`, SVG `feTurbulence`).
 - Tipografías: **Anton** (títulos, condensada y pesada) e **IBM Plex Mono** (texto).
 - Bordes duros, líneas de 1–2 px, sin esquinas redondeadas ni sombras de color.
 - Hover = invertir blanco/negro.
 - Fotos en escala de grises con alto contraste.
 - Respetar `prefers-reduced-motion`.
+
+### Logo
+
+- `assets/img/logo-nombre.webp`: planeta con anillo + "DREAMS OF NEPTUNE". Se usa como título principal del hero.
+- `assets/img/logo.webp`: solo el planeta. Se usa en la barra de navegación.
+- Ambos son recortes con **fondo transparente** (la luminancia del original se usa como transparencia y el color es el blanco hueso), así funcionan sobre cualquier fondo oscuro.
+- Íconos generados del planeta: `favicon-32.png`, `apple-touch-icon.png` (180) e `icon-512.png` (también imagen para redes / Open Graph).
+- Los originales (PNG 1024×1536 con fondo negro, ~2.4 MB) están en `assets/img/originals/`, que está en `.gitignore` y **no se sube** al repo. Para regenerar las versiones web hace falta tenerlos en local.
 
 Historial: la primera versión era espacial (azul/cian, planeta con anillos) y se descartó por no tener el tono buscado.
 

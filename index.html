@@ -15,7 +15,9 @@
   <meta property="og:locale" content="es_MX">
   <meta name="twitter:card" content="summary">
 
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:image" content="https://dreamsofneptune.github.io/Band/assets/img/icon-512.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
@@ -26,7 +28,10 @@
   <a class="skip" href="#bio">Saltar al contenido</a>
 
   <header class="nav">
-    <a class="nav__brand" href="#top" aria-label="Inicio">D.O.N.</a>
+    <a class="nav__brand" href="#top" aria-label="Dreams Of Neptune, inicio">
+      <img src="assets/img/logo.webp" alt="" width="640" height="398">
+      <span>D.O.N.</span>
+    </a>
     <nav aria-label="Principal">
       <ul class="nav__links">
         <li><a href="#bio">Bio</a></li>
@@ -40,21 +45,13 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero" aria-labelledby="band-name">
-      <svg class="hero__mark" viewBox="0 0 600 600" aria-hidden="true">
-        <circle cx="300" cy="300" r="250"/>
-        <circle class="hero__mark-inner" cx="300" cy="300" r="180"/>
-        <line x1="0" y1="300" x2="600" y2="300"/>
-      </svg>
-
       <div class="hero__meta hero__meta--top">
         <span data-field="origin">Morelia, Michoacán, México</span>
         <span>Est. <span data-field="founded">2026</span></span>
       </div>
 
       <h1 id="band-name" class="hero__title">
-        <span class="hero__line">Dreams</span>
-        <span class="hero__line hero__line--of">of</span>
-        <span class="hero__line">Neptune</span>
+        <img class="hero__logo" src="assets/img/logo-nombre.webp" alt="Dreams Of Neptune" width="875" height="820" fetchpriority="high">
       </h1>
 
       <div class="hero__bottom">

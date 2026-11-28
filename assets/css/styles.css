@@ -6,10 +6,10 @@
 
 :root {
   --bg: #000;
-  --ink: #f2f2f2;
+  --ink: #ded7cc;          /* blanco hueso, igual que el logo */
   --muted: #8c8c8c;
-  --line: #f2f2f2;
-  --line-soft: rgba(242, 242, 242, 0.18);
+  --line: #ded7cc;
+  --line-soft: rgba(222, 215, 204, 0.18);
 
   --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
   --font-body: "IBM Plex Mono", ui-monospace, "Courier New", monospace;
@@ -82,10 +82,17 @@ img { max-width: 100%; display: block; }
 }
 
 .nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--font-display);
   font-size: 1.3rem;
   letter-spacing: 0.08em;
   text-decoration: none;
+}
+.nav__brand img {
+  width: 52px;
+  height: auto;
 }
 
 .nav__links {
@@ -121,27 +128,6 @@ img { max-width: 100%; display: block; }
   isolation: isolate;
 }
 
-.hero__mark {
-  position: absolute;
-  z-index: -1;
-  width: min(110vw, 820px);
-  right: -12%;
-  top: 50%;
-  transform: translateY(-50%);
-  opacity: 0.22;
-}
-.hero__mark circle,
-.hero__mark line {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 1.5;
-}
-.hero__mark-inner {
-  stroke-dasharray: 3 9;
-  transform-origin: 300px 300px;
-  animation: spin 80s linear infinite;
-}
-
 .hero__meta {
   display: flex;
   justify-content: space-between;
@@ -156,27 +142,17 @@ img { max-width: 100%; display: block; }
 
 .hero__title {
   margin: 0;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(4.2rem, 19vw, 17rem);
-  line-height: 0.84;
-  text-transform: uppercase;
-  letter-spacing: -0.01em;
-  display: flex;
-  flex-direction: column;
+  flex: 1;
+  display: grid;
+  place-items: center;
 }
 
-.hero__line { display: block; }
-
-.hero__line--of {
-  font-family: var(--font-body);
-  font-weight: 300;
-  font-size: 0.16em;
-  line-height: 1;
-  letter-spacing: 0.6em;
-  text-transform: lowercase;
-  color: var(--muted);
-  margin: 0.35em 0 0.45em 0.2em;
+.hero__logo {
+  width: min(560px, 82vw);
+  max-height: 58svh;
+  height: auto;
+  object-fit: contain;
+  animation: rise 1.4s ease-out both;
 }
 
 .hero__bottom {
@@ -476,8 +452,9 @@ img { max-width: 100%; display: block; }
 }
 
 /* ---------- Animaciones ---------- */
-@keyframes spin {
-  to { transform: rotate(360deg); }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); filter: blur(4px); }
+  to   { opacity: 1; transform: none; filter: none; }
 }
 @keyframes grain {
   0%   { transform: translate(0, 0); }
@@ -491,7 +468,6 @@ img { max-width: 100%; display: block; }
 @media (max-width: 760px) {
   .nav__links { display: none; }
   .bio { grid-template-columns: 1fr; }
-  .hero__mark { right: -40%; }
   .hero__meta { flex-direction: column; gap: 4px; }
 }
 
