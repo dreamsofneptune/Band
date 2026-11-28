@@ -116,7 +116,7 @@ function setupReveal() {
 
 async function init() {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    document.querySelector(".hero__orbit")?.pauseAnimations?.();
+    document.querySelector(".hero__mark")?.pauseAnimations?.();
   }
 
   setField("year", new Date().getFullYear());
