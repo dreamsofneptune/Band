@@ -1,0 +1,39 @@
+# ── Secretos y variables de entorno ──────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ── Sistema operativo ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ── Editores ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ── Dependencias y builds (por si se usan en el futuro) ──────
+node_modules/
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*
+
+# ── Material de trabajo de la banda (no publicar) ────────────
+# Archivos fuente pesados o sin publicar
+*.psd
+*.ai
+*.wav
+*.aiff
+*.flac
+stems/
+masters/
+private/
+borradores/
