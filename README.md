@@ -1,6 +1,6 @@
 # Dreams Of Neptune — Web oficial
 
-Landing page oficial de la banda **Dreams Of Neptune**: [dreamsofneptune.band](https://dreamsofneptune.band)
+Landing page oficial de la banda **Dreams Of Neptune**: [dreamsofneptune.github.io/Band](https://dreamsofneptune.github.io/Band/)
 
 ## Estructura
 
@@ -13,7 +13,6 @@ Landing page oficial de la banda **Dreams Of Neptune**: [dreamsofneptune.band](h
 │   ├── js/             # Scripts
 │   └── img/
 │       └── members/    # Fotos de los miembros
-├── CNAME               # Dominio personalizado para GitHub Pages
 └── LICENSE
 ```
 
@@ -53,7 +52,7 @@ Y abre <http://localhost:8000>.
 
 ## Publicación
 
-La web se publica con **GitHub Pages** desde la rama `main`, usando el dominio definido en `CNAME`.
+La web se publica con **GitHub Pages** desde la rama `main` en <https://dreamsofneptune.github.io/Band/>.
 
 ## Licencia
 
