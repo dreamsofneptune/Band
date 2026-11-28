@@ -1,0 +1,66 @@
+{
+  "band": {
+    "name": "Dreams Of Neptune",
+    "tagline": "Música sin órbita fija.",
+    "description": "Dreams Of Neptune es una banda de Morelia, Michoacán, que explora el rock y el metal progresivo sin ponerse límites: de lo atmosférico a lo pesado.",
+    "genres": [
+      "Rock progresivo",
+      "Metal",
+      "Alternativo",
+      "Experimental"
+    ],
+    "origin": "Morelia, Michoacán, México",
+    "founded": 2026,
+    "bio": [
+      "Dreams Of Neptune nace en Morelia, Michoacán, como una idea que llevaba años flotando entre ensayos, riffs sueltos y pláticas de madrugada. En 2026 decidimos dejar de soñarla y empezar a construirla.",
+      "Nuestra música parte del rock y el metal progresivo, pero no le ponemos límites: hay canciones que piden toda la distorsión y otras que solo necesitan una guitarra limpia y espacio para respirar. Nos mueve explorar estructuras que cambian, atmósferas densas y momentos de calma antes de la tormenta, y llevar cada idea hasta donde tenga que llegar, sin importar la etiqueta.",
+      "Como Neptuno, preferimos lo profundo y lo desconocido. Esto apenas comienza."
+    ]
+  },
+  "social": [
+    {
+      "name": "Instagram",
+      "handle": "@dreamsofneptune.band",
+      "url": "https://www.instagram.com/dreamsofneptune.band"
+    },
+    {
+      "name": "TikTok",
+      "handle": "@dreamsofneptune.band",
+      "url": "https://www.tiktok.com/@dreamsofneptune.band"
+    },
+    {
+      "name": "YouTube",
+      "handle": "@DreamsOfNeptuneBand",
+      "url": "https://www.youtube.com/@DreamsOfNeptuneBand"
+    }
+  ],
+  "members": [
+    {
+      "name": "Lurek",
+      "role": "Guitarra",
+      "roles_studio": [
+        "Voz",
+        "Teclados",
+        "Batería"
+      ],
+      "bio": "Guitarrista de Dreams Of Neptune. En el estudio también se encarga de la voz, los teclados y la batería.",
+      "photo": "assets/img/members/lurek.webp",
+      "social": []
+    },
+    {
+      "name": "Pablo",
+      "role": "Bajo",
+      "roles_studio": [],
+      "bio": "Bajista de Dreams Of Neptune.",
+      "photo": "assets/img/members/pablo.webp",
+      "social": []
+    }
+  ],
+  "contact": {
+    "email": "dreamsofneptune.band@gmail.com"
+  },
+  "site": {
+    "url": "https://dreamsofneptune.band",
+    "language": "es-MX"
+  }
+}
