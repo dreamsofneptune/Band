@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dreams Of Neptune</title>
   <meta name="description" content="Dreams Of Neptune es una banda de Morelia, Michoacán, que explora el rock y el metal progresivo sin ponerse límites: de lo atmosférico a lo pesado.">
-  <meta name="theme-color" content="#04050a">
+  <meta name="theme-color" content="#000000">
 
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website">
@@ -15,17 +15,23 @@
   <meta property="og:locale" content="es_MX">
   <meta name="twitter:card" content="summary">
 
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta property="og:image" content="https://dreamsofneptune.github.io/Band/assets/img/icon-512.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Space+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
+  <div class="grain" aria-hidden="true"></div>
   <a class="skip" href="#bio">Saltar al contenido</a>
 
   <header class="nav">
-    <a class="nav__brand" href="#top" aria-label="Inicio">DON</a>
+    <a class="nav__brand" href="#top" aria-label="Dreams Of Neptune, inicio">
+      <img src="assets/img/logo.webp" alt="" width="640" height="398">
+      <span>D.O.N.</span>
+    </a>
     <nav aria-label="Principal">
       <ul class="nav__links">
         <li><a href="#bio">Bio</a></li>
@@ -39,47 +45,28 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero" aria-labelledby="band-name">
-      <div class="hero__sky" aria-hidden="true"></div>
-      <svg class="hero__orbit" viewBox="0 0 600 600" aria-hidden="true">
-        <defs>
-          <radialGradient id="planet" cx="35%" cy="30%" r="75%">
-            <stop offset="0%" stop-color="#3a6bff"/>
-            <stop offset="45%" stop-color="#14256b"/>
-            <stop offset="100%" stop-color="#04050a"/>
-          </radialGradient>
-        </defs>
-        <g class="ring ring--1">
-          <ellipse cx="300" cy="300" rx="280" ry="90"/>
-          <circle class="moon" r="5">
-            <animateMotion dur="24s" repeatCount="indefinite" path="M20,300 a280,90 0 1,0 560,0 a280,90 0 1,0 -560,0"/>
-          </circle>
-        </g>
-        <g class="ring ring--2"><ellipse cx="300" cy="300" rx="220" ry="62"/></g>
-        <circle cx="300" cy="300" r="120" fill="url(#planet)"/>
-        <g class="ring ring--3"><ellipse cx="300" cy="300" rx="175" ry="44"/></g>
-      </svg>
+      <div class="hero__meta hero__meta--top">
+        <span data-field="origin">Morelia, Michoacán, México</span>
+        <span>Est. <span data-field="founded">2026</span></span>
+      </div>
 
-      <div class="hero__content">
-        <p class="eyebrow" data-field="origin">Morelia, Michoacán, México</p>
-        <h1 id="band-name" class="hero__title">
-          <span>Dreams</span>
-          <span class="hero__of">Of</span>
-          <span>Neptune</span>
-        </h1>
+      <h1 id="band-name" class="hero__title">
+        <img class="hero__logo" src="assets/img/logo-nombre.webp" alt="Dreams Of Neptune" width="875" height="820" fetchpriority="high">
+      </h1>
+
+      <div class="hero__bottom">
         <p class="hero__tagline" data-field="tagline">Música sin órbita fija.</p>
         <div class="hero__cta">
           <a class="btn btn--solid" href="#redes">Escúchanos</a>
           <a class="btn" href="#bio">Conócenos</a>
         </div>
       </div>
-
-      <a class="hero__scroll" href="#bio" aria-label="Bajar a la biografía"><span></span></a>
     </section>
 
     <!-- BIO -->
     <section id="bio" class="section">
       <header class="section__head">
-        <span class="section__num">01</span>
+        <span class="section__num">[01]</span>
         <h2>La banda</h2>
       </header>
       <div class="bio">
@@ -97,7 +84,7 @@
     <!-- MIEMBROS -->
     <section id="miembros" class="section">
       <header class="section__head">
-        <span class="section__num">02</span>
+        <span class="section__num">[02]</span>
         <h2>Miembros</h2>
       </header>
       <div class="members" data-list="members"></div>
@@ -106,7 +93,7 @@
     <!-- REDES -->
     <section id="redes" class="section">
       <header class="section__head">
-        <span class="section__num">03</span>
+        <span class="section__num">[03]</span>
         <h2>Síguenos</h2>
       </header>
       <ul class="social" data-list="social"></ul>
@@ -115,7 +102,7 @@
     <!-- CONTACTO -->
     <section id="contacto" class="section section--contact">
       <header class="section__head">
-        <span class="section__num">04</span>
+        <span class="section__num">[04]</span>
         <h2>Contacto</h2>
       </header>
       <p class="contact__lead">Booking, prensa o colaboraciones:</p>
@@ -124,7 +111,7 @@
   </main>
 
   <footer class="footer">
-    <p>© <span data-field="year">2026</span> Dreams Of Neptune. Todos los derechos reservados.</p>
+    <p>© <span data-field="year">2026</span> Dreams Of Neptune — Todos los derechos reservados.</p>
   </footer>
 
   <script src="assets/js/main.js" defer></script>
