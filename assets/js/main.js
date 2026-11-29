@@ -52,7 +52,7 @@ function renderMembers(members = []) {
 
     const avatar = el("div", { class: "member__avatar" }, member.name.charAt(0));
     if (member.photo) {
-      const img = el("img", { src: member.photo, alt: `Foto de ${member.name}`, loading: "lazy" });
+      const img = el("img", { src: member.photo, alt: `Foto de ${member.name}`, decoding: "async" });
       img.addEventListener("load", () => avatar.replaceChildren(img));
     }
 
