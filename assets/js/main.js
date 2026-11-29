@@ -91,6 +91,25 @@ function renderSocial(social = []) {
   container.replaceChildren(...items);
 }
 
+function renderNavSocial(social = []) {
+  const container = document.querySelector('[data-list="nav-social"]');
+  if (!container) return;
+  const items = social.map((network) => {
+    const link = el("a", {
+      href: network.url,
+      target: "_blank",
+      rel: "noopener noreferrer",
+      "aria-label": `${network.name} (se abre en una pestaña nueva)`,
+      title: network.name,
+    });
+    link.append(svgIcon(network.name));
+    const li = el("li");
+    li.append(link);
+    return li;
+  });
+  container.replaceChildren(...items);
+}
+
 function setupReveal() {
   const targets = document.querySelectorAll(".section__head, .bio, .reveal");
   targets.forEach((node) => node.classList.add("reveal"));
@@ -132,6 +151,7 @@ async function init() {
     renderGenres(band.genres);
     renderMembers(members);
     renderSocial(social);
+    renderNavSocial(social);
   } catch (error) {
     console.error("No se pudo cargar data/band.json:", error);
   }
