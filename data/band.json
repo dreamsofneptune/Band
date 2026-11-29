@@ -38,12 +38,8 @@
     {
       "name": "Lurek",
       "role": "Guitarra",
-      "roles_studio": [
-        "Voz",
-        "Teclados",
-        "Batería"
-      ],
-      "bio": "Guitarrista de Dreams Of Neptune. En el estudio también se encarga de la voz, los teclados y la batería.",
+      "roles_studio": [],
+      "bio": "Guitarrista de Dreams Of Neptune.",
       "photo": "assets/img/members/lurek.webp",
       "social": []
     },

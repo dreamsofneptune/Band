@@ -8,7 +8,7 @@ Landing page oficial de la banda **Dreams Of Neptune** (Morelia, Michoacán, Mé
 
 ## La banda
 
-- **Miembros actuales:** Lurek (guitarra; en el estudio también voz, teclados y batería) y Pablo (bajo).
+- **Miembros actuales:** Lurek (guitarra) y Pablo (bajo).
 - **Género:** no quieren encasillarse. Parten del rock y el metal progresivo, pero pueden ir hacia algo más pesado o más simple. Por eso se usa una lista de estilos (`genres`) en lugar de un único género.
 - **Bios de miembros:** de momento son mínimas a propósito. Todavía no deciden si serán reales o un personaje; no inventar datos biográficos.
 - **Redes:** Instagram y TikTok `@dreamsofneptune.band`, YouTube `@DreamsOfNeptuneBand`.
