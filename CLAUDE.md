@@ -34,6 +34,7 @@ Landing page oficial de la banda **Dreams Of Neptune** (Morelia, Michoacán, Mé
   - Las etiquetas `<meta>` (description, Open Graph) están fijas en `index.html`; actualizarlas a mano si cambia la descripción.
 - **Agregar una red social:** añadir `{ "name", "handle", "url" }` a `social`. Los íconos están en `ICONS` dentro de `main.js` (instagram, tiktok, youtube, spotify; las demás usan un ícono genérico).
 - **Fotos de miembros:** `assets/img/members/<nombre>.webp`, cuadradas (~800×800, ≤300 KB). Si la foto no existe, se muestra la inicial del nombre.
+- **Caché:** `index.html` carga `styles.css?v=N` y `main.js?v=N`. **Subir el número `N` cada vez que cambien el CSS o el JS**, si no, los navegadores siguen mostrando la versión vieja.
 - **Rutas:** usar siempre rutas **relativas** (sin `/` inicial), porque el sitio vive en el subdirectorio `/Band/`.
 - **Ver en local:** `python -m http.server 8000` y abrir http://localhost:8000 (no funciona abriendo el archivo directo, por el `fetch` de `band.json`).
 
